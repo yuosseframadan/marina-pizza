@@ -25,7 +25,7 @@ window.MARINA = {
         { name: "خضروات", img: "assets/pizza/veg.jpg", sizes: [125, 160, 210] },
         { name: "تكساس برجر", img: "assets/pizza/texas.jpg", sizes: [155, 195, 270] },
         { name: "تونة", img: "assets/pizza/tuna.jpg", sizes: [null, 185, 260] },
-        { name: "ميكس تشيز", img: "assets/pizza/mix_cheese.jpg", sizes: [110, 150, 190] },
+        { name: "ميكس تشيز", img: "assets/pizza/mix_cheese.jpg", sizes: [120, 170, 225] },
         { name: "سوبر سوبريم", img: "assets/pizza/super_supreme.jpg", sizes: [160, 210, 280] },
         { name: "جمبري", img: "assets/pizza/shrimp.jpg", sizes: [null, 320, 420] },
         { name: "مفروم", img: "assets/pizza/minced.jpg", sizes: [140, 185, 260] },
